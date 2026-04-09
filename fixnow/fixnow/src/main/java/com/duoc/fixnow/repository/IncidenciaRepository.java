@@ -14,7 +14,9 @@ public class IncidenciaRepository {
     public IncidenciaRepository(){
         listaIncidencias.add(new Incidencia("Titulo","Descripcion","estado","prioridad","Rodolfo"));
     }
+    //Los metodos utilizan for para explorar toda la lista de incidentes cuando es necesario
     // Metodos Get
+    //Obtiene todos los incidentes
     public ResponseEntity<?> listarIncidencias() {
         try {
             return ResponseEntity.ok(listaIncidencias);
@@ -50,7 +52,7 @@ public class IncidenciaRepository {
         }
     }
 
-    // Agregar
+    //Agrega un incidente
     public ResponseEntity<?> agregarIncidencia (Incidencia incidencia){
         try {
             listaIncidencias.add(incidencia);
@@ -60,7 +62,7 @@ public class IncidenciaRepository {
         }
     }
 
-    //  Actualizacion
+    //Actualiza un incidente, se debe proporcionar un id y todos los datos
     public ResponseEntity<?> actualizarIncidencia (Integer id, Incidencia incidenciaActualizada){
         try{
             for(Incidencia incidencia :listaIncidencias){
@@ -80,7 +82,7 @@ public class IncidenciaRepository {
     }
 
     //Eliminacion
-    // Es muy probable que el codigo este malo
+    //Elimina un incidente
     public ResponseEntity<?> eliminarIncidente(Integer id){
         try{
             for (Incidencia incidencia : listaIncidencias){
