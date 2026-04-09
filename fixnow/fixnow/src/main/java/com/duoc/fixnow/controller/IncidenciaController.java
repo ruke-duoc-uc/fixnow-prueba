@@ -32,6 +32,7 @@ public class IncidenciaController {
     public ResponseEntity<?> buscarPorId(@PathVariable Integer id){
         try {
             return ResponseEntity.ok(incidenciaService.getById(id));
+
         }catch (Exception e){
             return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body("No se pudo buscar el incidente");
         }

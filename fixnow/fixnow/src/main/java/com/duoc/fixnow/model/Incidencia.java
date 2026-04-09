@@ -16,7 +16,8 @@ public class Incidencia {
     private static int contador = 1;
     private List<String> estados = new ArrayList<>();
     private List<String> prioridades = new ArrayList<>();
-    // No logre implementar esto a tiempo, por que 
+    // No logre implementar esto a tiempo
+    // Las listas eran la unica forma que se me ocurrio para forzar estados y prioridades
     private Incidencia(){
         estados.add("BAJA");estados.add("MEDIA");estados.add("ALTA");estados.add("CRITICA");
         prioridades.add("ABIERTO");prioridades.add("ENPROCESO");prioridades.add("RESUELTA");
